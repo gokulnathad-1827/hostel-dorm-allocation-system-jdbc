@@ -1,0 +1,61 @@
+package com.hostel.bean;
+
+public class Room {
+
+    private String roomID;
+    private String roomType;
+    private int totalUnits;
+    private int occupiedUnits;
+    private int capacity;
+
+    public Room() {
+    }
+
+    public Room(String roomID, String roomType, int totalUnits, int occupiedUnits, int capacity) {
+        this.roomID = roomID;
+        this.roomType = roomType;
+        this.totalUnits = totalUnits;
+        this.occupiedUnits = occupiedUnits;
+        this.capacity = capacity;
+    }
+
+    public String getRoomID() {
+        return roomID;
+    }
+
+    public void setRoomID(String roomID) {
+        this.roomID = roomID;
+    }
+
+    public String getRoomType() {
+        return roomType;
+    }
+
+    public void setRoomType(String roomType) {
+        this.roomType = roomType;
+    }
+
+    public int getTotalUnits() {
+        return totalUnits;
+    }
+
+    public void setTotalUnits(int totalUnits) {
+        this.totalUnits = totalUnits;
+    }
+
+    public int getOccupiedUnits() {
+        return occupiedUnits;
+    }
+
+    public void setOccupiedUnits(int occupiedUnits) {
+        this.occupiedUnits = occupiedUnits;
+    }
+
+    public int getCapacity() {
+        return capacity;
+    }
+
+    public void setCapacity(int capacity) {
+        this.capacity = capacity;
+    }
+}
